@@ -1,0 +1,26 @@
+# Local runtime data, reports and binaries (may contain personal paths/names)
+/build/
+/.state/
+/reports/
+/.local-private/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Historical personal operation records; retained locally only
+/ACTIVATION_REPORT.md
+/NOTIFICATIONS.md
+/OPERATIONS.md
+/PPT_COMMON_TIME_UPDATE.md
+/TIMEZONE_REPAIR.md
+/TIME_METADATA_UPDATE.md
+/VERIFICATION.md
+# One-time probes that operate on the installed agent or real Downloads
+/scripts/prepare-validation-probe.py
+/scripts/verify-agent-runtime.py
+/scripts/trash-validation-probe.swift
+/scripts/calendar-probe.py

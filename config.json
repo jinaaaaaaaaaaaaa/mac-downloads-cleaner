@@ -1,0 +1,32 @@
+{
+  "target": "~/Downloads",
+  "dryRun": true,
+  "recursive": false,
+  "stabilitySeconds": 600,
+  "recheckSeconds": 2,
+  "cleanupOldInstallers": false,
+  "installerRetentionDays": 7,
+  "automaticSuffixPatterns": [
+    "^(.+) \\([1-9][0-9]*\\)(\\.[^.]+)?$",
+    "^(.+) (?:[2-9]|[1-9][0-9]+)(\\.[^.]+)?$"
+  ],
+  "temporarySuffixes": [
+    ".download",
+    ".crdownload",
+    ".part",
+    ".partial",
+    ".tmp",
+    ".temp",
+    ".opdownload",
+    ".filepart",
+    ".aria2",
+    ".!qb",
+    ".!ut",
+    ".bc!",
+    ".downloadfile"
+  ],
+  "scheduleHour": 0,
+  "scheduleMinute": 0,
+  "logMaxBytes": 2097152,
+  "logBackups": 4
+}
